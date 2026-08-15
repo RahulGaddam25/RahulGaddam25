@@ -1,12 +1,24 @@
-- 👋 Hi, I’m @RahulGaddam25
-- 👀 I’m interested in ... web development,UI ux design
-- 🌱 I’m currently learning ... 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm @RahulGaddam25
 
-<!---
-RahulGaddam25/RahulGaddam25 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## About Me
+
+I build Data Science and Machine Learning projects with Python, focused on practical predictive applications and well-structured APIs.
+
+## Skills & Technologies
+
+- **Machine Learning:** scikit-learn, Random Forest
+- **Data:** pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn
+- **APIs & Testing:** FastAPI, Uvicorn, pytest, HTTPX
+
+## Featured Project
+
+### Customer Churn Prediction API
+
+A machine learning API for predicting telecom customer churn, built with Random Forest and FastAPI.
+
+[View the project →](https://github.com/RahulGaddam25/-customer-churn-prediction)
+
+## Connect With Me
+
+- GitHub: [@RahulGaddam25](https://github.com/RahulGaddam25)
